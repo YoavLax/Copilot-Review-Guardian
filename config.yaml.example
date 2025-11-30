@@ -1,0 +1,39 @@
+# GitHub Security Code Review Configuration
+# Copy this file to config.yaml and fill in your credentials
+
+github:
+  # Personal Access Token with repo scope for private repositories
+  # Generate at: https://github.com/settings/tokens
+  pat: "ghp_your_personal_access_token_here"
+  
+  # Repository to scan (format: owner/repo)
+  repository: "your-org/your-repo"
+  
+  # Number of days to look back for PRs
+  days_to_scan: 7
+
+azure_ai_foundry:
+  # Azure AI Foundry endpoint for Anthropic Claude
+  # Format: https://<your-resource>.services.ai.azure.com/anthropic/
+  endpoint: "https://your-resource.services.ai.azure.com/anthropic/"
+  
+  # API key for Azure AI Foundry
+  api_key: "your_azure_ai_foundry_api_key"
+  
+  # Model/deployment name
+  model: "claude-sonnet-4-5"
+
+email:
+  # SMTP server configuration
+  smtp_server: "smtp.office365.com"
+  smtp_port: 587
+  
+  # Sender credentials
+  sender_email: "your-sender@domain.com"
+  sender_password: "your_email_password_or_app_password"
+  
+  # Recipient for security alerts
+  recipient_email: "security-team@your-domain.com"
+  
+  # Use TLS
+  use_tls: true
